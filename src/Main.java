@@ -14,7 +14,7 @@ public class Main {
 
         Customer customer = new Customer(name, phone);
 
-        system.showAvailableRooms(); // 🔴 ВАЖНО
+        system.showAvailableRooms();
 
         System.out.print("Choose room number: ");
         int roomNumber = sc.nextInt();
